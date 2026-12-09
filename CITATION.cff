@@ -1,40 +1,62 @@
 cff-version: 1.2.0
 
-title: "ASSIS: Back from Java — Java to UML"
+title: "Horus: A tool for diagram extraction and visualization for Java projects with Maven"
 
 message: >
-  If you use ASSIS in academic work, please cite it using the metadata below.
+  If you use Horus in academic work, please cite it using the metadata below.
 
 type: software
 
 authors:
+  - family-names: Batista
+    given-names: Ricardo Rossa
+    affiliation: "Pontifícia Universidade Católica do Rio Grande do Sul (PUCRS)"
+    country: BR
+  - family-names: Rocha
+    given-names: João Filipe Farah da
+    affiliation: "Pontifícia Universidade Católica do Rio Grande do Sul (PUCRS)"
+    country: BR
   - family-names: Mangan
     given-names: Marco Aurélio Souza
+    affiliation: "Pontifícia Universidade Católica do Rio Grande do Sul (PUCRS)"
     country: BR
     orcid: "https://orcid.org/0000-0002-8939-9155"
 
-version: "0.7.0"
-
-date-released: 2025-12-28
+version: "0.9.5-SNAPSHOT"
 
 abstract: >
-  ASSIS is an open-source reverse engineering tool that extracts descriptive
-  UML from Java source code. It is designed for novice and
-  intermediate programmers, supporting software comprehension, teaching,
-  and agile modeling practices. ASSIS leverages JavaParser and PlantUML to
-  generate customizable, layered diagrams aligned with educational and
-  architectural viewpoints.
+  Horus generates diagrams of a Java Spring project built with Maven from the
+  sources the project already maintains: the pom.xml and the source code. It
+  produces class (UML), entity (ER), dependency, reactor (multi-module) and
+  C4 level 2 container diagrams as text (Mermaid and PlantUML), so they can be
+  versioned with the code and regenerated whenever the project changes. What
+  the sources do not support is not drawn; uncertain elements are marked and
+  omissions are recorded as comments in the generated files. Horus extends
+  ASSIS, which generates the UML class diagram. Developed as a Computer Science
+  TCC at PUCRS, 2026.
 
 keywords:
   - Java
+  - Spring
+  - Maven
   - UML
+  - C4 model
+  - entity-relationship diagram
   - reverse engineering
-  - software modeling
   - software visualization
   - software architecture
-  - education
 
 license: MIT
 
-repository-code: "https://github.com/masmangan/assis"
-url: "https://github.com/masmangan/assis"
+repository-code: "https://github.com/d0gz/horus"
+url: "https://github.com/d0gz/horus"
+
+references:
+  - type: software
+    title: "ASSIS: Back from Java — Java to UML"
+    authors:
+      - family-names: Mangan
+        given-names: Marco Aurélio Souza
+        orcid: "https://orcid.org/0000-0002-8939-9155"
+    repository-code: "https://github.com/masmangan/assis"
+    license: MIT
